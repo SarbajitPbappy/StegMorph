@@ -1,0 +1,106 @@
+seed 4 ds ixi: train 4186 slices (322 subjects), test 1131 (87 subjects); cover features 6s
+<PROJECT_ROOT>/.venv_py314/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 300 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+  bpp 0.01 RANDSEQ: 27s fails 0,0 stats {'pvd_pairs': 19.9, 'lsb_pairs': 200.3, 'mse': 0.02047, 'changed_frac': 0.014}
+<PROJECT_ROOT>/.venv_py314/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 300 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+  bpp 0.01 ORIG: 29s fails 0,0 stats {'pvd_pairs': 27.1, 'lsb_pairs': 185.8, 'mse': 0.02254, 'changed_frac': 0.01374}
+<PROJECT_ROOT>/.venv_py314/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 300 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+  bpp 0.01 M:ORIG: 129s fails 0,0 stats {'pvd_pairs': 27.1, 'lsb_pairs': 185.7, 'mse': 0.02252, 'changed_frac': 0.01374}
+<PROJECT_ROOT>/.venv_py314/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 300 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+  bpp 0.01 COSTKEY: 28s fails 0,0 stats {'pvd_pairs': 28.5, 'lsb_pairs': 183.2, 'mse': 0.02269, 'changed_frac': 0.01369}
+<PROJECT_ROOT>/.venv_py314/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 300 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+  bpp 0.01 COSTMIX: 29s fails 0,0 stats {'pvd_pairs': 28.5, 'lsb_pairs': 183.1, 'mse': 0.02287, 'changed_frac': 0.01371}
+<PROJECT_ROOT>/.venv_py314/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 300 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+  bpp 0.01 ANTIKEY: 28s fails 0,0 stats {'pvd_pairs': 14.5, 'lsb_pairs': 211.2, 'mse': 0.01915, 'changed_frac': 0.01417}
+<PROJECT_ROOT>/.venv_py314/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 300 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+  bpp 0.01 ANTIMIX: 29s fails 0,0 stats {'pvd_pairs': 14.5, 'lsb_pairs': 211.1, 'mse': 0.01894, 'changed_frac': 0.01414}
+A 0.01 AUC {'RANDSEQ': 0.767, 'ORIG': 0.774, 'M:ORIG': 0.7703, 'COSTKEY': 0.6135, 'COSTMIX': 0.7668, 'ANTIKEY': 0.8925, 'ANTIMIX': 0.7683}
+    {'ORIG-RANDSEQ': (0.007, [-0.0027, 0.0163]), 'M:ORIG-RANDSEQ': (0.0033, [-0.0064, 0.0137]), 'COSTKEY-RANDSEQ': (-0.1535, [-0.1683, -0.1368]), 'COSTMIX-RANDSEQ': (-0.0002, [-0.009, 0.0085]), 'ANTIKEY-RANDSEQ': (0.1255, [0.1156, 0.136]), 'ANTIMIX-RANDSEQ': (0.0013, [-0.0082, 0.0109]), 'ORIG-M:ORIG': (0.0037, [-0.0053, 0.0128]), 'COSTKEY-COSTMIX': (-0.1533, [-0.1678, -0.137]), 'ANTIKEY-ANTIMIX': (0.1242, [0.1136, 0.135])}
+B 0.01 AUC {'RANDSEQ': 0.5857, 'ORIG': 0.6221, 'M:ORIG': 0.602, 'COSTKEY': 0.5928, 'COSTMIX': 0.5947, 'ANTIKEY': 0.6712, 'ANTIMIX': 0.5998}
+    {'ORIG-RANDSEQ': (0.0364, [0.0177, 0.0548]), 'M:ORIG-RANDSEQ': (0.0163, [-0.0018, 0.0337]), 'COSTKEY-RANDSEQ': (0.0071, [-0.0157, 0.0335]), 'COSTMIX-RANDSEQ': (0.009, [-0.0125, 0.0306]), 'ANTIKEY-RANDSEQ': (0.0855, [0.0634, 0.1074]), 'ANTIMIX-RANDSEQ': (0.0141, [-0.0032, 0.0312]), 'ORIG-M:ORIG': (0.0201, [0.0019, 0.0368]), 'COSTKEY-COSTMIX': (-0.0019, [-0.0217, 0.0196]), 'ANTIKEY-ANTIMIX': (0.0714, [0.051, 0.0912])}
+D 0.01 AUC {'RANDSEQ': 0.7905, 'ORIG': 0.8143, 'M:ORIG': 0.8063, 'COSTKEY': 0.6071, 'COSTMIX': 0.8033, 'ANTIKEY': 0.9096, 'ANTIMIX': 0.8027}
+    {'ORIG-RANDSEQ': (0.0238, [0.0132, 0.0346]), 'M:ORIG-RANDSEQ': (0.0158, [0.0051, 0.0261]), 'COSTKEY-RANDSEQ': (-0.1834, [-0.2019, -0.1654]), 'COSTMIX-RANDSEQ': (0.0128, [0.0017, 0.0234]), 'ANTIKEY-RANDSEQ': (0.1191, [0.1065, 0.1318]), 'ANTIMIX-RANDSEQ': (0.0122, [0.0013, 0.0223]), 'ORIG-M:ORIG': (0.008, [-0.0023, 0.0183]), 'COSTKEY-COSTMIX': (-0.1962, [-0.2138, -0.1778]), 'ANTIKEY-ANTIMIX': (0.1069, [0.0947, 0.1187])}
+S 0.01 AUC {'RANDSEQ': 0.7905, 'ORIG': 0.8143, 'M:ORIG': 0.8063, 'COSTKEY': 0.7196, 'COSTMIX': 0.8033, 'ANTIKEY': 0.9385, 'ANTIMIX': 0.8027}
+    {'ORIG-RANDSEQ': (0.0238, [0.0132, 0.0346]), 'M:ORIG-RANDSEQ': (0.0158, [0.0051, 0.0261]), 'COSTKEY-RANDSEQ': (-0.0709, [-0.0911, -0.0523]), 'COSTMIX-RANDSEQ': (0.0128, [0.0017, 0.0234]), 'ANTIKEY-RANDSEQ': (0.148, [0.1333, 0.1622]), 'ANTIMIX-RANDSEQ': (0.0122, [0.0013, 0.0223]), 'ORIG-M:ORIG': (0.008, [-0.0023, 0.0183]), 'COSTKEY-COSTMIX': (-0.0837, [-0.1012, -0.0656]), 'ANTIKEY-ANTIMIX': (0.1358, [0.1226, 0.1487])}
+payload 0.01 done 350s
+  bpp 0.02 RANDSEQ: 25s fails 0,0 stats {'pvd_pairs': 39.9, 'lsb_pairs': 400.2, 'mse': 0.04071, 'changed_frac': 0.02794}
+  bpp 0.02 ORIG: 25s fails 0,0 stats {'pvd_pairs': 53.4, 'lsb_pairs': 373.3, 'mse': 0.04467, 'changed_frac': 0.02749}
+  bpp 0.02 M:ORIG: 127s fails 0,0 stats {'pvd_pairs': 53.4, 'lsb_pairs': 373.2, 'mse': 0.0445, 'changed_frac': 0.02749}
+<PROJECT_ROOT>/.venv_py314/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 300 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=300).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+  bpp 0.02 COSTKEY: 28s fails 0,0 stats {'pvd_pairs': 56.4, 'lsb_pairs': 367.3, 'mse': 0.04512, 'changed_frac': 0.02751}
+  bpp 0.02 COSTMIX: 30s fails 0,0 stats {'pvd_pairs': 56.4, 'lsb_pairs': 367.2, 'mse': 0.04527, 'changed_frac': 0.02741}
+  bpp 0.02 ANTIKEY: 28s fails 0,0 stats {'pvd_pairs': 29.1, 'lsb_pairs': 421.9, 'mse': 0.03808, 'changed_frac': 0.02826}
+  bpp 0.02 ANTIMIX: 30s fails 0,0 stats {'pvd_pairs': 29.1, 'lsb_pairs': 421.9, 'mse': 0.0378, 'changed_frac': 0.02828}
+A 0.02 AUC {'RANDSEQ': 0.9093, 'ORIG': 0.9134, 'M:ORIG': 0.911, 'COSTKEY': 0.7253, 'COSTMIX': 0.914, 'ANTIKEY': 0.9728, 'ANTIMIX': 0.9093}
+    {'ORIG-RANDSEQ': (0.0041, [-0.0029, 0.0106]), 'M:ORIG-RANDSEQ': (0.0017, [-0.0046, 0.0079]), 'COSTKEY-RANDSEQ': (-0.184, [-0.1977, -0.1698]), 'COSTMIX-RANDSEQ': (0.0047, [-0.0016, 0.0109]), 'ANTIKEY-RANDSEQ': (0.0635, [0.0543, 0.0739]), 'ANTIMIX-RANDSEQ': (0.0, [-0.0069, 0.007]), 'ORIG-M:ORIG': (0.0024, [-0.0046, 0.0092]), 'COSTKEY-COSTMIX': (-0.1887, [-0.201, -0.1755]), 'ANTIKEY-ANTIMIX': (0.0635, [0.0539, 0.0732])}
+B 0.02 AUC {'RANDSEQ': 0.6652, 'ORIG': 0.7066, 'M:ORIG': 0.6899, 'COSTKEY': 0.6548, 'COSTMIX': 0.692, 'ANTIKEY': 0.7404, 'ANTIMIX': 0.6832}
+    {'ORIG-RANDSEQ': (0.0414, [0.0255, 0.0574]), 'M:ORIG-RANDSEQ': (0.0247, [0.0081, 0.0423]), 'COSTKEY-RANDSEQ': (-0.0104, [-0.0318, 0.0126]), 'COSTMIX-RANDSEQ': (0.0268, [0.01, 0.043]), 'ANTIKEY-RANDSEQ': (0.0752, [0.0547, 0.0958]), 'ANTIMIX-RANDSEQ': (0.018, [0.0015, 0.036]), 'ORIG-M:ORIG': (0.0167, [0.0, 0.0337]), 'COSTKEY-COSTMIX': (-0.0372, [-0.0565, -0.0159]), 'ANTIKEY-ANTIMIX': (0.0572, [0.0368, 0.0769])}
+D 0.02 AUC {'RANDSEQ': 0.9156, 'ORIG': 0.931, 'M:ORIG': 0.9291, 'COSTKEY': 0.7379, 'COSTMIX': 0.9239, 'ANTIKEY': 0.9764, 'ANTIMIX': 0.9195}
+    {'ORIG-RANDSEQ': (0.0154, [0.0086, 0.0228]), 'M:ORIG-RANDSEQ': (0.0135, [0.0071, 0.02]), 'COSTKEY-RANDSEQ': (-0.1777, [-0.1936, -0.1624]), 'COSTMIX-RANDSEQ': (0.0083, [0.0021, 0.0145]), 'ANTIKEY-RANDSEQ': (0.0608, [0.0507, 0.0717]), 'ANTIMIX-RANDSEQ': (0.0039, [-0.004, 0.0114]), 'ORIG-M:ORIG': (0.0019, [-0.0037, 0.0079]), 'COSTKEY-COSTMIX': (-0.186, [-0.2015, -0.1722]), 'ANTIKEY-ANTIMIX': (0.0569, [0.0464, 0.0687])}
+S 0.02 AUC {'RANDSEQ': 0.9156, 'ORIG': 0.931, 'M:ORIG': 0.9291, 'COSTKEY': 0.8544, 'COSTMIX': 0.9239, 'ANTIKEY': 0.9888, 'ANTIMIX': 0.9195}
+    {'ORIG-RANDSEQ': (0.0154, [0.0086, 0.0228]), 'M:ORIG-RANDSEQ': (0.0135, [0.0071, 0.02]), 'COSTKEY-RANDSEQ': (-0.0612, [-0.0772, -0.0461]), 'COSTMIX-RANDSEQ': (0.0083, [0.0021, 0.0145]), 'ANTIKEY-RANDSEQ': (0.0732, [0.0607, 0.0865]), 'ANTIMIX-RANDSEQ': (0.0039, [-0.004, 0.0114]), 'ORIG-M:ORIG': (0.0019, [-0.0037, 0.0079]), 'COSTKEY-COSTMIX': (-0.0695, [-0.0843, -0.0554]), 'ANTIKEY-ANTIMIX': (0.0693, [0.0563, 0.084])}
+payload 0.02 done 345s
+DONE 4

@@ -1,0 +1,10 @@
+seed 1: train 663 test 286
+  bpp 0.005 RANDFG F: AUC 0.6929 (37s)
+  bpp 0.005 RANDFG M: AUC 0.6929 (81s)
+  bpp 0.005 GAFG F: AUC 0.7193 (20s)
+  bpp 0.005 GAFG M: AUC 0.7193 (65s)
+F 0.005 AUC {'RANDFG': 0.6929, 'GAFG': 0.7193}
+    {}
+M 0.005 AUC {'RANDFG': 0.6929, 'GAFG': 0.7193}
+    {}
+DONE 1 146s

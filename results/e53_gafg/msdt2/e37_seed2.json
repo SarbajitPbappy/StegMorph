@@ -1,0 +1,23 @@
+{
+ "seed": 2,
+ "n_train": 3510,
+ "n_test": 949,
+ "dsub": 2000,
+ "n_learners": 100,
+ "results": {
+  "msdt2|F|0.005": {
+   "auc": {
+    "RANDFG": 0.8552,
+    "GAFG": 0.8885
+   },
+   "contrasts": {}
+  },
+  "msdt2|M|0.005": {
+   "auc": {
+    "RANDFG": 0.8552,
+    "GAFG": 0.8885
+   },
+   "contrasts": {}
+  }
+ }
+}

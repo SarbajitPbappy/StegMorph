@@ -1,0 +1,23 @@
+{
+ "seed": 2,
+ "n_train": 663,
+ "n_test": 286,
+ "dsub": 2000,
+ "n_learners": 100,
+ "results": {
+  "bratst2|F|0.005": {
+   "auc": {
+    "RANDFG": 0.7089,
+    "GAFG": 0.7388
+   },
+   "contrasts": {}
+  },
+  "bratst2|M|0.005": {
+   "auc": {
+    "RANDFG": 0.7089,
+    "GAFG": 0.7388
+   },
+   "contrasts": {}
+  }
+ }
+}

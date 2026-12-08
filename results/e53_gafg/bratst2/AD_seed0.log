@@ -1,0 +1,9 @@
+seed 0 ds bratst2: train 663 slices (51 subjects), test 286 (22 subjects); cover features 2s
+  bpp 0.005 RANDFG: 3s fails 0,0 stats {'pvd_pairs': 6.9, 'lsb_pairs': 106.3, 'mse': 0.00942, 'changed_frac': 0.00714}
+  bpp 0.005 GAFG: 3s fails 0,0 stats {'pvd_pairs': 9.7, 'lsb_pairs': 100.6, 'mse': 0.01018, 'changed_frac': 0.00702}
+A 0.005 AUC {'RANDFG': 0.7653, 'GAFG': 0.813}
+    {'GAFG-RANDFG': (0.0477, [0.0253, 0.0692])}
+D 0.005 AUC {'RANDFG': 0.8749, 'GAFG': 0.9136}
+    {'GAFG-RANDFG': (0.0387, [0.0179, 0.0613])}
+payload 0.005 done 8s
+DONE 0

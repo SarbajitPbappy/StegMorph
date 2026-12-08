@@ -1,0 +1,10 @@
+seed 1 ds bratst2: train 663 slices (51 subjects), test 286 (22 subjects); cover features 3s
+  bpp 0.005 RANDFG: 8s fails 0,0 stats {'pvd_pairs': 6.7, 'lsb_pairs': 106.6, 'mse': 0.00927, 'changed_frac': 0.00708}
+  bpp 0.005 ORIG: 15s fails 0,0 stats {'pvd_pairs': 14.6, 'lsb_pairs': 90.9, 'mse': 0.01147, 'changed_frac': 0.00685}
+  bpp 0.005 COSTFG: 7s fails 0,0 stats {'pvd_pairs': 5.6, 'lsb_pairs': 108.7, 'mse': 0.00907, 'changed_frac': 0.00715}
+A 0.005 AUC {'RANDFG': 0.7785, 'ORIG': 0.9995, 'COSTFG': 0.5579}
+    {'COSTFG-RANDFG': (-0.2206, [-0.2531, -0.1915])}
+D 0.005 AUC {'RANDFG': 0.889, 'ORIG': 0.9987, 'COSTFG': 0.5475}
+    {'COSTFG-RANDFG': (-0.3415, [-0.3987, -0.2771])}
+payload 0.005 done 33s
+DONE 1

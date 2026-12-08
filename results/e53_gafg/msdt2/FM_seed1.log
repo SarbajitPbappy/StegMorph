@@ -1,0 +1,10 @@
+seed 1: train 3510 test 949
+  bpp 0.005 RANDFG F: AUC 0.8529 (151s)
+  bpp 0.005 RANDFG M: AUC 0.8529 (352s)
+  bpp 0.005 GAFG F: AUC 0.8990 (82s)
+  bpp 0.005 GAFG M: AUC 0.8990 (282s)
+F 0.005 AUC {'RANDFG': 0.8529, 'GAFG': 0.899}
+    {}
+M 0.005 AUC {'RANDFG': 0.8529, 'GAFG': 0.899}
+    {}
+DONE 1 634s

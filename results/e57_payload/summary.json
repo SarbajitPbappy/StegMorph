@@ -1,0 +1,110 @@
+[
+ {
+  "scheme": "RANDSEQ",
+  "nominal_bpp": 0.0027,
+  "chars": 1,
+  "useful_bits": 8,
+  "framing_bits": 32,
+  "channel_bits": 120,
+  "channel_bpp": 0.00732421875,
+  "changed_px": 57.35190097259063,
+  "changed_pct": 0.3500482237096596,
+  "useful_per_change": 0.13948970939643876
+ },
+ {
+  "scheme": "RANDSEQ",
+  "nominal_bpp": 0.01,
+  "chars": 16,
+  "useful_bits": 128,
+  "framing_bits": 32,
+  "channel_bits": 480,
+  "channel_bpp": 0.029296875,
+  "changed_px": 228.67816091954023,
+  "changed_pct": 1.3957407282686782,
+  "useful_per_change": 0.5597386277959286
+ },
+ {
+  "scheme": "RANDSEQ",
+  "nominal_bpp": 0.02,
+  "chars": 36,
+  "useful_bits": 288,
+  "framing_bits": 32,
+  "channel_bits": 960,
+  "channel_bpp": 0.05859375,
+  "changed_px": 457.920424403183,
+  "changed_pct": 2.7949244653514587,
+  "useful_per_change": 0.6289302347135013
+ },
+ {
+  "scheme": "HILLR",
+  "nominal_bpp": 0.01,
+  "chars": 16,
+  "useful_bits": 128,
+  "framing_bits": 32,
+  "channel_bits": 480,
+  "channel_bpp": 0.029296875,
+  "changed_px": 59.95579133510168,
+  "changed_pct": 0.3659411092230327,
+  "useful_per_change": 2.134906355994691
+ },
+ {
+  "scheme": "SUNIR",
+  "nominal_bpp": 0.01,
+  "chars": 16,
+  "useful_bits": 128,
+  "framing_bits": 32,
+  "channel_bits": 480,
+  "channel_bpp": 0.029296875,
+  "changed_px": 57.0946065428824,
+  "changed_pct": 0.34847782313771,
+  "useful_per_change": 2.2418930219593025
+ },
+ {
+  "scheme": "HILLR",
+  "nominal_bpp": 0.02,
+  "chars": 36,
+  "useful_bits": 288,
+  "framing_bits": 32,
+  "channel_bits": 960,
+  "channel_bpp": 0.05859375,
+  "changed_px": 131.45181255526083,
+  "changed_pct": 0.8023181918656056,
+  "useful_per_change": 2.1909169177787344
+ },
+ {
+  "scheme": "SUNIR",
+  "nominal_bpp": 0.02,
+  "chars": 36,
+  "useful_bits": 288,
+  "framing_bits": 32,
+  "channel_bits": 960,
+  "channel_bpp": 0.05859375,
+  "changed_px": 124.41644562334217,
+  "changed_pct": 0.7593777198690318,
+  "useful_per_change": 2.3148065238247524
+ },
+ {
+  "scheme": "HILLR",
+  "nominal_bpp": 0.032,
+  "chars": 61,
+  "useful_bits": 488,
+  "framing_bits": 32,
+  "channel_bits": 1560,
+  "channel_bpp": 0.09521484375,
+  "changed_px": 230.03536693191865,
+  "changed_pct": 1.4040244563715738,
+  "useful_per_change": 2.1214129223200215
+ },
+ {
+  "scheme": "SUNIR",
+  "nominal_bpp": 0.032,
+  "chars": 61,
+  "useful_bits": 488,
+  "framing_bits": 32,
+  "channel_bits": 1560,
+  "channel_bpp": 0.09521484375,
+  "changed_px": 217.25375773651635,
+  "changed_pct": 1.3260117049347921,
+  "useful_per_change": 2.2462212165362985
+ }
+]
